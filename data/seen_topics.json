@@ -43,5 +43,755 @@
     "date": "2026-07-02",
     "area": "Auctions and market design",
     "topic": "The Hidden Clock: Why Auction Designers Make You Wait"
+  },
+  {
+    "date": "2026-07-03",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "The Relationship Banker's Edge: How Private Equity Firms Use Repeated Lending Relationships to Win"
+  },
+  {
+    "date": "2026-07-04",
+    "area": "Commodity and agricultural markets",
+    "topic": "How a Futures Contract Turns a Cornfield into a Price Guarantee"
+  },
+  {
+    "date": "2026-07-05",
+    "area": "Insurance and the pricing of risk",
+    "topic": "When the Bank Insures Itself: The Hidden Option in Deposit Insurance"
+  },
+  {
+    "date": "2026-07-06",
+    "area": "The science of habits and motivation",
+    "topic": "The 43% Rule: Why Most of Your Day Runs on Autopilot"
+  },
+  {
+    "date": "2026-07-07",
+    "area": "Supply chains and logistics",
+    "topic": "The Hidden Tension in Every Supply Chain: Why Sales Wants More Inventory Than Logistics"
+  },
+  {
+    "date": "2026-07-08",
+    "area": "The economics of attention and media",
+    "topic": "Why Style Is the Real Currency in the Attention Economy"
+  },
+  {
+    "date": "2026-07-09",
+    "area": "Complex systems and emergence",
+    "topic": "Why Power Laws Keep Showing Up in Networks"
+  },
+  {
+    "date": "2026-07-10",
+    "area": "Black markets and illicit trade",
+    "topic": "The Wet Market as a Viral Incubator: Why Illicit Wildlife Trade Creates Pandemic Risk"
+  },
+  {
+    "date": "2026-07-11",
+    "area": "Monetary policy and central banking",
+    "topic": "The Unseen Bargain: Why Central Bank Independence Exists"
+  },
+  {
+    "date": "2026-07-12",
+    "area": "Network effects and platform economics",
+    "topic": "Why Free Users Are the Product: The Invisible Cross-Subsidy of Two-Sided Platforms"
+  },
+  {
+    "date": "2026-07-13",
+    "area": "Pensions, debt, and demographics",
+    "topic": "The Pension Timebomb: Why Demographics and Debt Are Colliding"
+  },
+  {
+    "date": "2026-07-14",
+    "area": "The economics of information and signaling",
+    "topic": "Why a Useless Degree Can Be a Smart Investment: The Logic of Signaling"
+  },
+  {
+    "date": "2026-07-15",
+    "area": "Geopolitics of energy and resources",
+    "topic": "The Coming Shift from Petrostates to \"Recyclostates\""
+  },
+  {
+    "date": "2026-07-16",
+    "area": "Development economics",
+    "topic": "Why Randomised Experiments Changed Development Economics"
+  },
+  {
+    "date": "2026-07-17",
+    "area": "Tax havens and offshore finance",
+    "topic": "How the \"Conduit\" Became More Powerful Than the Sink"
+  },
+  {
+    "date": "2026-07-18",
+    "area": "The economics of healthcare",
+    "topic": "Why Healthcare Doesn't Follow Normal Economic Rules"
+  },
+  {
+    "date": "2026-07-19",
+    "area": "The economics of crime and punishment",
+    "topic": "Why a Rational Criminal Calculates: Gary Becker's Economic Theory of Crime"
+  },
+  {
+    "date": "2026-07-20",
+    "area": "Urban economics and housing",
+    "topic": "The Filtering Paradox: Why Building Luxury Housing Can Make Poor Neighborhoods More Affordable"
+  },
+  {
+    "date": "2026-07-21",
+    "area": "Behavioral economics and cognitive biases",
+    "topic": "The Hidden Architecture of Bad Choices: How Behavioral Economics Reveals the \"Sludge\" in Our Decisions"
+  },
+  {
+    "date": "2026-07-22",
+    "area": "The informal economy",
+    "topic": "The Two Billion Who Work Off the Books: Why the Informal Economy Is Not a Bug, but a Feature"
+  },
+  {
+    "date": "2026-07-23",
+    "area": "Game theory and strategic incentives",
+    "topic": "Why Your Brain Betrays You in a Negotiation: The Behavioral Game Theory of Trust"
+  },
+  {
+    "date": "2026-07-24",
+    "area": "Shipping and maritime trade",
+    "topic": "The Ancient Roots of Global Trade: How the Indus People Mastered the Sea"
+  },
+  {
+    "date": "2026-07-27",
+    "area": "Industrial organization and monopolies",
+    "topic": "Why a Monopoly Can Be Cheaper Than Competition: The Logic of Natural Monopoly"
+  },
+  {
+    "date": "2026-07-28",
+    "area": "Venture capital and startup financing",
+    "topic": "Why Top Venture Capitalists Get a Discount on Startup Equity"
+  },
+  {
+    "date": "2026-07-29",
+    "area": "Labor markets and gig work",
+    "topic": "Why Recessions Push Workers onto Gig Platforms"
+  },
+  {
+    "date": "2026-07-30",
+    "area": "The history and nature of money",
+    "topic": "When Money Wasn't a Thing: The African Pre-Colonial Paradox"
+  },
+  {
+    "date": "2026-07-31",
+    "area": "Real estate and the value of land",
+    "topic": "The Appraisal That Decides Your Tax Bill: Why Property Value Is a Negotiated Number"
+  },
+  {
+    "date": "2026-08-01",
+    "area": "Auctions and market design",
+    "topic": "Why the Fastest Trader Wins Nothing: The High-Frequency Trading Arms Race as a Market Design Failure"
+  },
+  {
+    "date": "2026-08-02",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "The Debt Trap That Pays for Itself: Why an LBO Is a Loan on the Company's Own Chest"
+  },
+  {
+    "date": "2026-08-03",
+    "area": "Commodity and agricultural markets",
+    "topic": "When the Cornfield Becomes a Casino: The Speculative Bubble Test"
+  },
+  {
+    "date": "2026-08-04",
+    "area": "Insurance and the pricing of risk",
+    "topic": "Why a Building Under Construction Is Riskier Than a Finished One"
+  },
+  {
+    "date": "2026-08-05",
+    "area": "The science of habits and motivation",
+    "topic": "Why a $25,000 Prize Is a Motivation Experiment in Disguise"
+  },
+  {
+    "date": "2026-08-06",
+    "area": "Supply chains and logistics",
+    "topic": "The 1905 Tibet Supply Line: When “Supply Chain” Meant an Army’s Lifeline"
+  },
+  {
+    "date": "2026-08-07",
+    "area": "The economics of attention and media",
+    "topic": "Why Your Attention Is Priced Like a Commodity, Not a Choice"
+  },
+  {
+    "date": "2026-08-08",
+    "area": "Complex systems and emergence",
+    "topic": "Why the Network’s Shape, Not Its Size, Decides What Emerges"
+  },
+  {
+    "date": "2026-08-09",
+    "area": "Black markets and illicit trade",
+    "topic": "The Artifact’s Double Life: Why Illicit Antiquities Trade Destroys More Than the Law"
+  },
+  {
+    "date": "2026-08-10",
+    "area": "Monetary policy and central banking",
+    "topic": "Why a Central Bank Must Be a Banker Before It Can Be a Policymaker"
+  },
+  {
+    "date": "2026-08-11",
+    "area": "Network effects and platform economics",
+    "topic": "Why the Chicken-and-Egg Problem Is the Real Origin Story of Every Platform"
+  },
+  {
+    "date": "2026-08-12",
+    "area": "Pensions, debt, and demographics",
+    "topic": "Why Greece’s Pension Was a Bargain That Broke the State"
+  },
+  {
+    "date": "2026-08-13",
+    "area": "The economics of information and signaling",
+    "topic": "Why an Ordinary Leaf Is a Living Signal: The Economics of Honest Advertising in Nature"
+  },
+  {
+    "date": "2026-08-14",
+    "area": "Geopolitics of energy and resources",
+    "topic": "When the Oil Weapon Goes Green: How the Energy Transition Rewrites Geopolitical Power"
+  },
+  {
+    "date": "2026-08-15",
+    "area": "Development economics",
+    "topic": "Why a Development Index Can Hide Inequality: The HDI’s Blind Spot"
+  },
+  {
+    "date": "2026-08-16",
+    "area": "Tax havens and offshore finance",
+    "topic": "The “Tax-Neutral” Vehicle: Why a Zero-Tax Structure Isn’t About Avoiding Taxes"
+  },
+  {
+    "date": "2026-08-17",
+    "area": "The economics of healthcare",
+    "topic": "Why a Diagnosis Is Cheaper Than a Cure: The Economics of AI in Healthcare"
+  },
+  {
+    "date": "2026-08-18",
+    "area": "The economics of crime and punishment",
+    "topic": "Why Punishment Is a Price Tag: The Economics of Deterrence as a Market for Crime"
+  },
+  {
+    "date": "2026-08-19",
+    "area": "Urban economics and housing",
+    "topic": "Why Cities Grow a Second Heart: The Economics of Polycentric Urban Form"
+  },
+  {
+    "date": "2026-08-20",
+    "area": "Behavioral economics and cognitive biases",
+    "topic": "Why Your Brain Sells You a Story: The Misperception of Feedback in Complex Systems"
+  },
+  {
+    "date": "2026-08-21",
+    "area": "The informal economy",
+    "topic": "The Soviet Union’s Shadow Economy: When the Plan Itself Created the Black Market"
+  },
+  {
+    "date": "2026-08-22",
+    "area": "Game theory and strategic incentives",
+    "topic": "Why a Meeting Point Beats a Map: The Strange Power of Schelling Points"
+  },
+  {
+    "date": "2026-08-23",
+    "area": "Shipping and maritime trade",
+    "topic": "Why the Wind Decided the World’s First Trade Routes"
+  },
+  {
+    "date": "2026-08-24",
+    "area": "Industrial organization and monopolies",
+    "topic": "Why the State Itself Becomes a Monopolist: The Coercive Logic of Government Monopoly"
+  },
+  {
+    "date": "2026-08-25",
+    "area": "Venture capital and startup financing",
+    "topic": "Why the First Unicorn Was a $70,000 Bet on a Computer"
+  },
+  {
+    "date": "2026-08-26",
+    "area": "Labor markets and gig work",
+    "topic": "Why the Gig Economy Is a Migration Machine"
+  },
+  {
+    "date": "2026-08-27",
+    "area": "The history and nature of money",
+    "topic": "Why the Definition of Money Is a Political Weapon"
+  },
+  {
+    "date": "2026-08-28",
+    "area": "Real estate and the value of land",
+    "topic": "The Intermediaries Who Make Land Worth More: The Hidden Value Chain of Land Assembly"
+  },
+  {
+    "date": "2026-08-29",
+    "area": "Auctions and market design",
+    "topic": "Why the Fastest Trader Still Loses: The Auction That Rewards Patience Over Speed"
+  },
+  {
+    "date": "2026-08-30",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "Why a $55 Billion Buyout Is a Loan on a Kingdom’s Ambition"
+  },
+  {
+    "date": "2026-08-31",
+    "area": "Commodity and agricultural markets",
+    "topic": "Why a Cornfield Is Also a Bank: The Futures Contract as a Price Insurance Policy"
+  },
+  {
+    "date": "2026-09-01",
+    "area": "Insurance and the pricing of risk",
+    "topic": "Why a Half-Built Tower Is a Risk That Refuses to Be Priced"
+  },
+  {
+    "date": "2026-09-02",
+    "area": "The science of habits and motivation",
+    "topic": "Why 43% of Your Day Runs on Autopilot — and Why That’s a Feature, Not a Bug"
+  },
+  {
+    "date": "2026-09-03",
+    "area": "Supply chains and logistics",
+    "topic": "Why the “People Dimension” Is the Most Underrated Lever in Supply Chains"
+  },
+  {
+    "date": "2026-09-04",
+    "area": "The economics of attention and media",
+    "topic": "Why Hyperfocus Is the Hidden Price of an Attention Economy"
+  },
+  {
+    "date": "2026-09-05",
+    "area": "Complex systems and emergence",
+    "topic": "Why Preferential Attachment Makes the Rich Get Richer — and Networks Self-Organize"
+  },
+  {
+    "date": "2026-09-06",
+    "area": "Black markets and illicit trade",
+    "topic": "Why a Wet Market Is a Mixing Vessel for the Next Pandemic"
+  },
+  {
+    "date": "2026-09-07",
+    "area": "Monetary policy and central banking",
+    "topic": "Why a Central Bank’s Independence Is a Promise It Must Keep Breaking"
+  },
+  {
+    "date": "2026-09-08",
+    "area": "Network effects and platform economics",
+    "topic": "Why a Platform’s Best Salespeople Work for Free"
+  },
+  {
+    "date": "2026-09-09",
+    "area": "Pensions, debt, and demographics",
+    "topic": "Why a “Demographic Dividend” Is a Loan That Comes Due"
+  },
+  {
+    "date": "2026-09-10",
+    "area": "The economics of information and signaling",
+    "topic": "Why a Diploma Is a Costly Lie Detector: The Economics of Credentials as Signals"
+  },
+  {
+    "date": "2026-09-11",
+    "area": "Geopolitics of energy and resources",
+    "topic": "The Textbook That Became a Foreign Policy: How a Geopolitics Manual Shaped a State"
+  },
+  {
+    "date": "2026-09-12",
+    "area": "Development economics",
+    "topic": "Why Development Economics Has No Textbook: The Discipline That Argues With Itself"
+  },
+  {
+    "date": "2026-09-13",
+    "area": "Tax havens and offshore finance",
+    "topic": "The Conduit and the Sink: Why the Biggest Tax Havens Are Onshore"
+  },
+  {
+    "date": "2026-09-14",
+    "area": "The economics of healthcare",
+    "topic": "The Third Party Who Never Feels the Bill: Why Healthcare Breaks the Rules of Economics"
+  },
+  {
+    "date": "2026-09-15",
+    "area": "The economics of crime and punishment",
+    "topic": "The Prison Population That Isn't a Crime Statistic"
+  },
+  {
+    "date": "2026-09-16",
+    "area": "Urban economics and housing",
+    "topic": "Why New Buildings Serve the Rich First: The Economics of Housing Filtering"
+  },
+  {
+    "date": "2026-09-17",
+    "area": "Behavioral economics and cognitive biases",
+    "topic": "Dark Nudges and Sludge: When Cognitive Biases Are Weaponized Against You"
+  },
+  {
+    "date": "2026-09-18",
+    "area": "The informal economy",
+    "topic": "The Half of China That Isn't on the Books"
+  },
+  {
+    "date": "2026-09-19",
+    "area": "Game theory and strategic incentives",
+    "topic": "The Algorithm That Must Assume You're Lying"
+  },
+  {
+    "date": "2026-09-20",
+    "area": "Shipping and maritime trade",
+    "topic": "The Nation That Owns the Sea Without Owning a Coastline"
+  },
+  {
+    "date": "2026-09-21",
+    "area": "Industrial organization and monopolies",
+    "topic": "Why Firms in the Same Field Grow to Look Alike — The Iron Cage of Monopoly"
+  },
+  {
+    "date": "2026-09-22",
+    "area": "Venture capital and startup financing",
+    "topic": "Why a Unicorn Is a Rarity That Gets Manufactured"
+  },
+  {
+    "date": "2026-09-23",
+    "area": "Labor markets and gig work",
+    "topic": "The Noncompeting Groups: Why Gig Work Grows When the Economy Shrinks"
+  },
+  {
+    "date": "2026-09-24",
+    "area": "The history and nature of money",
+    "topic": "Why Most Money Is Not Cash: The Invisible Ledger Behind Your Wallet"
+  },
+  {
+    "date": "2026-09-25",
+    "area": "Real estate and the value of land",
+    "topic": "The Appraisal Is a Guess With Legal Force"
+  },
+  {
+    "date": "2026-09-26",
+    "area": "Auctions and market design",
+    "topic": "The Auction That Rewards Patience Over Speed"
+  },
+  {
+    "date": "2026-09-27",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "Why the LBO's Real Edge Is a Bank Relationship, Not a Bigger Loan"
+  },
+  {
+    "date": "2026-09-28",
+    "area": "Commodity and agricultural markets",
+    "topic": "Why Gold ETFs Let You Own Gold Without Ever Touching It"
+  },
+  {
+    "date": "2026-09-29",
+    "area": "Insurance and the pricing of risk",
+    "topic": "Why an Insurer's Real Product Is a Price for Your Fear"
+  },
+  {
+    "date": "2026-09-30",
+    "area": "The science of habits and motivation",
+    "topic": "The Handshake Between Habit and Intent: Why Your Brain Runs Two Decision Systems at Once"
+  },
+  {
+    "date": "2026-10-01",
+    "area": "Supply chains and logistics",
+    "topic": "Why Your Supply Chain Is Really a Chain of Conflicting Wants"
+  },
+  {
+    "date": "2026-10-02",
+    "area": "The economics of attention and media",
+    "topic": "Why Attention Is the One Resource the Internet Made Cheaper to Capture and Costlier to Spend"
+  },
+  {
+    "date": "2026-10-03",
+    "area": "Complex systems and emergence",
+    "topic": "Why \"More Than the Sum of Its Parts\" Is a Research Program, Not a Slogan"
+  },
+  {
+    "date": "2026-10-04",
+    "area": "Black markets and illicit trade",
+    "topic": "The Papyrus Pipeline: How Stolen Fragments Reach the Shelf"
+  },
+  {
+    "date": "2026-10-05",
+    "area": "Monetary policy and central banking",
+    "topic": "The Two Jobs of a Central Bank — and Why Only One Needs Regulators"
+  },
+  {
+    "date": "2026-10-06",
+    "area": "Network effects and platform economics",
+    "topic": "Why the Platform Pays One Side to Show Up"
+  },
+  {
+    "date": "2026-10-07",
+    "area": "Pensions, debt, and demographics",
+    "topic": "The Pension Time Bomb Is a Promise With No Political Owner"
+  },
+  {
+    "date": "2026-10-08",
+    "area": "The economics of information and signaling",
+    "topic": "The Weight of the Scale: How Information Asymmetry Tips Every Transaction"
+  },
+  {
+    "date": "2026-10-09",
+    "area": "Geopolitics of energy and resources",
+    "topic": "The Sanction That Rebuilt the Map: How Energy Sanctions Redraw Who Supplies Whom"
+  },
+  {
+    "date": "2026-10-10",
+    "area": "Development economics",
+    "topic": "The Discipline That Won't Agree on What to Teach"
+  },
+  {
+    "date": "2026-10-11",
+    "area": "Tax havens and offshore finance",
+    "topic": "The Two Kinds of Tax Haven — and Why the \"Respectable\" One Is Costlier"
+  },
+  {
+    "date": "2026-10-12",
+    "area": "The economics of healthcare",
+    "topic": "The Third-Party Agent: Why Healthcare's Invisible Payer Distorts Every Price"
+  },
+  {
+    "date": "2026-10-13",
+    "area": "The economics of crime and punishment",
+    "topic": "The Punishment That Isn't Meant to Hurt: Why Deterrence Is a Forward-Looking Bet"
+  },
+  {
+    "date": "2026-10-14",
+    "area": "Urban economics and housing",
+    "topic": "The Price of a School Is Hidden in the House Next Door"
+  },
+  {
+    "date": "2026-10-15",
+    "area": "Behavioral economics and cognitive biases",
+    "topic": "The Bias That Isn't a Bug: When Confirmation Bias Is a Social Skill"
+  },
+  {
+    "date": "2026-10-16",
+    "area": "The informal economy",
+    "topic": "The Economy That Isn't Counted — and Why Governments Keep Recalculating It"
+  },
+  {
+    "date": "2026-10-17",
+    "area": "Game theory and strategic incentives",
+    "topic": "The Rendezvous You Never Agreed To: How Schelling Points Solve Coordination Without Communication"
+  },
+  {
+    "date": "2026-10-18",
+    "area": "Shipping and maritime trade",
+    "topic": "The Sea Lane That Is Invisible Infrastructure"
+  },
+  {
+    "date": "2026-10-19",
+    "area": "Industrial organization and monopolies",
+    "topic": "The Monopoly the State Grants on Purpose — and the One It Forbids Everyone Else to Break"
+  },
+  {
+    "date": "2026-10-20",
+    "area": "Venture capital and startup financing",
+    "topic": "The Two Kinds of Money Behind a Startup — and Why \"Smart Money\" Is a Different Product"
+  },
+  {
+    "date": "2026-10-21",
+    "area": "Labor markets and gig work",
+    "topic": "The Third Box: Why Gig Work's Real Battle Is Over the Classification Checkbox"
+  },
+  {
+    "date": "2026-10-22",
+    "area": "The history and nature of money",
+    "topic": "The Coin That Could Topple a Throne: How Unstable Money Was Read as Unstable Rule"
+  },
+  {
+    "date": "2026-10-23",
+    "area": "Real estate and the value of land",
+    "topic": "The Impossible Split: Why Valuers Can't Cleanly Separate Land From the Buildings on It"
+  },
+  {
+    "date": "2026-10-24",
+    "area": "Auctions and market design",
+    "topic": "The Auction Where Winning Is the Losing Move"
+  },
+  {
+    "date": "2026-10-25",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "The Legal Loophole That Lets a Buyout Strip Its Own Target"
+  },
+  {
+    "date": "2026-10-26",
+    "area": "Commodity and agricultural markets",
+    "topic": "The Price That Rises When the Harvest Arrives"
+  },
+  {
+    "date": "2026-10-27",
+    "area": "Insurance and the pricing of risk",
+    "topic": "The Risk You Keep vs. the Risk You Sell: Why Self-Insurance Is a Bet on Your Own Balance Sheet"
+  },
+  {
+    "date": "2026-10-28",
+    "area": "The science of habits and motivation",
+    "topic": "The 43% You Never Chose: Why Habit Is Motivation's Silent Majority"
+  },
+  {
+    "date": "2026-10-29",
+    "area": "Supply chains and logistics",
+    "topic": "The Tier You Can't See: Why Supply Chains Are Blind Below the First Layer"
+  },
+  {
+    "date": "2026-10-30",
+    "area": "The economics of attention and media",
+    "topic": "The Two Currencies of Attention: Calcified vs. Flow"
+  },
+  {
+    "date": "2026-10-31",
+    "area": "Complex systems and emergence",
+    "topic": "The Prediction You Can't Make From the Parts: Why Complex Systems Resist Reductionism"
+  },
+  {
+    "date": "2026-11-01",
+    "area": "Black markets and illicit trade",
+    "topic": "The Duty Gap: Why Smuggling Follows Tax Borders, Not Criminal Borders"
+  },
+  {
+    "date": "2026-11-02",
+    "area": "Monetary policy and central banking",
+    "topic": "The Credibility Machine: Why Central Banks Are Built to Ignore the Voters"
+  },
+  {
+    "date": "2026-11-03",
+    "area": "Network effects and platform economics",
+    "topic": "The Chicken-and-Egg Problem: Why Platforms Must Subsidize One Side to Win Both"
+  },
+  {
+    "date": "2026-11-04",
+    "area": "Pensions, debt, and demographics",
+    "topic": "The Pension Time Bomb Is a Promise With No Political Owner"
+  },
+  {
+    "date": "2026-11-05",
+    "area": "The economics of information and signaling",
+    "topic": "The Credential as a Costly Lie Detector"
+  },
+  {
+    "date": "2026-11-09",
+    "area": "Geopolitics of energy and resources",
+    "topic": "The Textbook That Rewrote a Superpower's Energy Map"
+  },
+  {
+    "date": "2026-11-10",
+    "area": "Development economics",
+    "topic": "The Discipline With No Canon: How Development Economics Argues About Its Own Foundations"
+  },
+  {
+    "date": "2026-11-11",
+    "area": "Tax havens and offshore finance",
+    "topic": "The Vanishing Middle: Why \"Conduit\" Havens Move Value They Never Keep"
+  },
+  {
+    "date": "2026-11-12",
+    "area": "The economics of healthcare",
+    "topic": "The Metric That Can't Measure: Why QALYs Are Health Economics' Most Useful Unreliable Ruler"
+  },
+  {
+    "date": "2026-11-13",
+    "area": "The economics of crime and punishment",
+    "topic": "The Rational Offender: Why Crime Is a Choice, Not a Character Flaw"
+  },
+  {
+    "date": "2026-11-14",
+    "area": "Urban economics and housing",
+    "topic": "The Filter That Runs Backwards: Why New Luxury Towers Can Lower Rents — Until Supply Fails"
+  },
+  {
+    "date": "2026-11-15",
+    "area": "Behavioral economics and cognitive biases",
+    "topic": "The Stacked Nudge: Why One Bias Sells and Three Sell More"
+  },
+  {
+    "date": "2026-11-16",
+    "area": "The informal economy",
+    "topic": "The Definition That Won't Hold Still: Why Economists Can't Agree on What the Informal Economy Is"
+  },
+  {
+    "date": "2026-11-17",
+    "area": "Game theory and strategic incentives",
+    "topic": "The Handshake You Never Made: How Focal Points Let Strangers Coordinate Without a Word"
+  },
+  {
+    "date": "2026-11-18",
+    "area": "Shipping and maritime trade",
+    "topic": "The Design Ship: Why Ports Are Built for a Vessel That Doesn't Exist Yet"
+  },
+  {
+    "date": "2026-11-19",
+    "area": "Industrial organization and monopolies",
+    "topic": "The Monopoly You're Not Allowed to Call a Monopoly: Why Dominance Is Legal but Abuse Is Not"
+  },
+  {
+    "date": "2026-11-20",
+    "area": "Venture capital and startup financing",
+    "topic": "The Control Premium: Why Venture Capital Buys Power, Not Just Shares"
+  },
+  {
+    "date": "2026-11-21",
+    "area": "Labor markets and gig work",
+    "topic": "The Noncompeting Group: Why Gig Workers Are Walled Off From the Rest of the Labor Market"
+  },
+  {
+    "date": "2026-11-22",
+    "area": "The history and nature of money",
+    "topic": "The Ledger That Outgrew the Coin: Why Most Money Is Now Just a Balance Somewhere"
+  },
+  {
+    "date": "2026-11-23",
+    "area": "Real estate and the value of land",
+    "topic": "The Tax That Must Guess: Why Property Tax Rests on an Appraisal Nobody Can Perfectly Make"
+  },
+  {
+    "date": "2026-11-24",
+    "area": "Auctions and market design",
+    "topic": "The Rules Are the Product: Why Market Design Beats the \"Invisible Hand\""
+  },
+  {
+    "date": "2026-11-25",
+    "area": "Private equity and leveraged buyouts",
+    "topic": "The Relationship Premium: How a Bank Handshake Lowers the Price of a Buyout"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "Commodity and agricultural markets",
+    "topic": "The Contract That Exists Only Because the Crop Doesn't"
+  },
+  {
+    "date": "2026-11-27",
+    "area": "Insurance and the pricing of risk",
+    "topic": "The Deductible as a Deliberate Blind Spot: Why You Buy Back the Small Losses Yourself"
+  },
+  {
+    "date": "2026-11-28",
+    "area": "The science of habits and motivation",
+    "topic": "The Two Engines: Why Habit and Motivation Are Not the Same Fuel"
+  },
+  {
+    "date": "2026-11-29",
+    "area": "Supply chains and logistics",
+    "topic": "The Conflict Built Into the Chain: Why Sales and the Warehouse Want Opposite Things"
+  },
+  {
+    "date": "2026-11-30",
+    "area": "The economics of attention and media",
+    "topic": "The Attention Economy's Unpayable Debt: Why \"Hyperfocus\" Is Both a Symptom and a Business Model"
+  },
+  {
+    "date": "2026-12-01",
+    "area": "Complex systems and emergence",
+    "topic": "The Notation You Need to See a Cell: Why Complex Systems Demand New Languages"
+  },
+  {
+    "date": "2026-12-03",
+    "area": "Black markets and illicit trade",
+    "topic": "The Provenance Problem: Why the Illicit Antiquities Trade Thrives on Missing Paperwork"
+  },
+  {
+    "date": "2026-12-04",
+    "area": "Monetary policy and central banking",
+    "topic": "One Institution, Two Jobs: Why the Central Bank's Lending Arm Has No Clean Justification"
+  },
+  {
+    "date": "2026-12-05",
+    "area": "Network effects and platform economics",
+    "topic": "The Subsidy Side: Why Free Users Are the Most Valuable Asset on a Platform"
   }
 ]
