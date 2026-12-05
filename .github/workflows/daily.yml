@@ -1,4 +1,4 @@
-name: Curiosity Daily (1x/morning)
+name: Business Daily (1x/morning)
 
 on:
   schedule:

@@ -91,5 +91,5 @@ def test_assemble_appends_sources_when_no_vocab_section():
 def test_assemble_footer_format():
     body = generate._assemble("## Hook\nT.", SRC, "2026-07-02", "deepseek-chat")
     assert body.rstrip().endswith(
-        "*Curiosity Daily · 2026-07-02 · grounded & fact-checked · deepseek-chat*"
+        "*Business Daily · 2026-07-02 · grounded & fact-checked · deepseek-chat*"
     )

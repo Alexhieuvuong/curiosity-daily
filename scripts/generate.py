@@ -1,13 +1,15 @@
 """
-generate.py — produce one daily curiosity brief + vocabulary, GROUNDED in real sources
+generate.py — produce one daily Business Daily piece + vocabulary, GROUNDED in real sources
 (research.py) and FACT-CHECKED by a supervisor pass (supervisor.py) before delivery.
 
+Two tracks, each with its own skill (system prompt):
+- CASE -> `case-study-writer`  (a real business case, MBA-style breakdown)
+- PM   -> `pm-lesson-writer`   (a PMI/PMBOK-style project-management lesson)
+
 Flow:
-1. Draft the brief with the `brief-writer` skill (system prompt) + dynamic data (user prompt).
-2. Parse the TOPIC line and the trailing ```json vocab block (vocab is set aside — not a
-   fabrication risk).
-3. Run the `fact-supervisor` review pass on the prose: it audits every factual claim against
-   the sources and auto-revises unsupported/uncited ones.
+1. Draft with the track's skill + dynamic data (user prompt).
+2. Parse the TOPIC line and the trailing ```json vocab block.
+3. Run the `fact-supervisor` pass on the prose (audits claims vs sources, auto-revises).
 4. Inject the verified ## Sources list (real URLs, never model-written) before the Vocabulary
    Builder, add a footer.
 
@@ -23,30 +25,44 @@ from skills import load_skill
 from supervisor import review_and_revise
 
 
-def _build_user_prompt(area, recent_topics, date_str, sources):
+SKILL_FOR_TRACK = {"CASE": "case-study-writer", "PM": "pm-lesson-writer"}
+
+_ASK = {
+    "CASE": ('Write a business case study on "{q}". If that names one company or event, '
+             'make it the case; if it is a broader theme, choose ONE specific real company '
+             'or decision from the material.'),
+    "PM": ('Write a project-management lesson on "{q}". If it is a concept, teach it and '
+           'anchor it in a real project from the material; if it names a real project, tell '
+           'its story and teach the PM concepts it illustrates.'),
+}
+
+
+def _build_user_prompt(track, query, recent_topics, date_str, sources):
     recent_block = "\n".join(f"- {t}" for t in recent_topics) or "(none yet)"
+    ask = _ASK.get(track, _ASK["CASE"]).format(q=query)
     if sources:
-        grounding = (f'You have REAL reference material below (a mix of encyclopedic and '
-                     f'academic sources). Choose ONE specific, curiosity-sparking angle within '
-                     f'"{area}" that THIS material supports, and base all facts on it, citing '
-                     f'[n].\n\nSOURCE MATERIAL:\n{sources_prompt_block(sources)}')
+        grounding = (f"You have REAL reference material below (encyclopedic and academic "
+                     f"sources). Base all facts on it, citing [n].\n\n"
+                     f"SOURCE MATERIAL:\n{sources_prompt_block(sources)}")
     else:
-        grounding = (f'No external sources were retrieved. Explain only from first principles '
-                     f'within "{area}"; state no specific statistic, date, or named case as '
-                     f'fact; label any example "Illustrative:".')
+        grounding = ("No external sources were retrieved. Use only broadly established "
+                     "concepts; state no specific figure, date, or named fact; label any "
+                     "example \"Illustrative:\".")
 
-    return f"""Today is {date_str}. {grounding}
+    return f"""Today is {date_str}. {ask}
 
-Your angle MUST be clearly different from every topic already covered:
+{grounding}
+
+Your title and angle MUST be clearly different from these recent pieces:
 {recent_block}
 
-Write the brief now, following your instructions exactly: the TOPIC line first, then the
+Write it now, following your instructions exactly: the TOPIC line first, then the
 sections in order, then the JSON vocabulary block."""
 
 
-def generate(area, recent_topics, date_str, sources):
-    system = load_skill("brief-writer")
-    user = _build_user_prompt(area, recent_topics, date_str, sources)
+def generate(track, query, recent_topics, date_str, sources):
+    system = load_skill(SKILL_FOR_TRACK.get(track, "case-study-writer"))
+    user = _build_user_prompt(track, query, recent_topics, date_str, sources)
     # Grounded summarization, not free invention.
     raw, model = chat(system, user, temperature=0.6)
 
@@ -98,4 +114,4 @@ def _assemble(prose, sources, date_str, model):
         prose = prose[: vb.start()].rstrip() + "\n\n" + sources_md + "\n" + prose[vb.start():]
     else:
         prose = prose.rstrip() + "\n\n" + sources_md
-    return f"{prose}\n\n---\n*Curiosity Daily · {date_str} · grounded & fact-checked · {model}*\n"
+    return f"{prose}\n\n---\n*Business Daily · {date_str} · grounded & fact-checked · {model}*\n"

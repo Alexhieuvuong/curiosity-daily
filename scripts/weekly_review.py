@@ -82,11 +82,11 @@ def main():
     try:
         review, model = chat(load_skill("weekly-reviewer"),
                              _build_prompt(rows, start_s, end_s), temperature=0.7)
-        footer = f"\n\n---\n*Curiosity Daily · weekly review · generated with {model}*\n"
+        footer = f"\n\n---\n*Business Daily · weekly review · generated with {model}*\n"
     except Exception as e:  # never fail the run over the quiz — fall back to the list
         print(f"[warn] LLM review failed ({e}); sending plain word list.")
         review = "_(Automated quiz unavailable this week — here are your words to review.)_"
-        footer = "\n\n---\n*Curiosity Daily · weekly review*\n"
+        footer = "\n\n---\n*Business Daily · weekly review*\n"
 
     body = f"{header}\n{review}\n\n{_reference(rows)}{footer}"
 

@@ -1,18 +1,39 @@
-# Curiosity Daily
+# Business Daily
 
-One curiosity-sparking topic every morning — generated, not scraped — written to make you
-think, plus a vocabulary builder so the habit grows your English over time.
+One business lesson every morning, plus the day's business headlines. The pieces are
+researched, written and fact-checked automatically, and a vocabulary builder grows your
+business English along the way.
 
-Each day the tool picks a broad interest area from `interests.txt`, asks an LLM (DeepSeek by
-default) for a **fresh, specific angle** it hasn't covered before, and writes an English
-brief that *tears the topic into pieces*: the core mechanic, who pays and who profits, the
-second-order effects, and one open question left deliberately unresolved. It then extracts
-8–12 useful words into a cumulative vocabulary log, emails you the brief, and archives it.
+*(The repo is still named `curiosity-daily`: it began as a general curiosity brief and was
+refocused on business case studies and project management in 2026-12.)*
+
+Each morning's email has two parts:
+
+1. **📰 Business headlines** (about 1 minute): 6 stories picked from the last ~36h of
+   Business Insider, VnExpress International (Vietnam business), BBC Business and Knowledge
+   at Wharton, each with a one-line "why it matters". Titles and links come straight from
+   the feeds (`scripts/news.py`).
+2. **The deep dive.** The track alternates day by day:
+   - **💼 Case study** (`CASE:` lines in `interests.txt`): one real company or decision
+     broken down MBA-style. Case at a glance → The situation → The decision point → What
+     happened → Why it worked (or didn't), with named frameworks → If you were the CEO →
+     Lessons for managers → Discussion question.
+   - **📐 Project management** (`PM:` lines): one PMI/PMBOK concept or famous real project.
+     The idea in one minute → How it works (with a worked example) → In a real project →
+     Common mistakes → Use it on Monday (checklist) → Exam corner (a PMP-style question).
+
+Both end with Sources and a **Vocabulary Builder** of 8–10 business/PM terms.
 
 ## What you get each morning
-- An email (via Resend) with the day's brief.
+- An email (via Resend) with the day's headlines and deep dive.
 - A dated archive file: `daily/YYYY-MM-DD-<topic-slug>.md`.
-- New words appended to `vocab/vocab.jsonl` (one JSON row per word — Anki/Quizlet friendly).
+- New terms appended to `vocab/vocab.jsonl` (one JSON row per word, Anki/Quizlet friendly).
+
+## Choosing topics
+Edit `interests.txt`, one topic per line, tagged `CASE:` or `PM:`. The text after the tag
+is also the research query, so name something concrete ("Nokia decline in the smartphone
+market", "Earned value management"). A line won't repeat until the rest of its track has
+had a turn.
 
 ## Grounded, not fabricated
 Each brief is **research-and-summary, not free invention.** Before writing, the tool
@@ -34,20 +55,13 @@ if the review can't be parsed, the original brief is kept rather than dropped.
 
 ## Skills
 Prompts live as modular, editable skill files in `skills/<name>/SKILL.md` (role → procedure →
-rubric → output format), loaded by `scripts/skills.py`: `brief-writer`, `fact-supervisor`,
-`weekly-reviewer`. Tune the method by editing markdown — no code changes needed.
-
-## Brief structure
-Why this is interesting → First principles → Break it into pieces → Follow the incentives →
-How it echoes elsewhere (adjacent fields) → A real-world case (cited) → Second-order effects
-→ A question to sit with → Go deeper → Sources → **Vocabulary Builder**.
-
-The "Go deeper" threads and the open question are good prompts to then discuss with Claude.
+rubric → output format), loaded by `scripts/skills.py`: `case-study-writer`, `pm-lesson-writer`,
+`fact-supervisor`, `weekly-reviewer`. Tune the method by editing markdown — no code changes needed.
 
 ## Weekly vocab review
 Once a week the tool emails an **active-recall review** of the past 7 days' words: a
 fill-in-the-blank quiz (new sentences, not the originals) + answer key, a short
-"connect-the-dots" paragraph that reuses the words, and a clean reference list. Archived to
+"connect-the-dots" workplace scene that reuses the words, and a clean reference list. Archived to
 `weekly/YYYY-Www.md`.
 
 ## Setup
@@ -84,17 +98,18 @@ Set repo Variables `API_BASE_URL=https://openrouter.ai/api/v1` and
 ## Layout
 ```
 scripts/main.py          daily orchestrator
-scripts/topics.py        area selection + seen-topic state
+scripts/topics.py        CASE/PM track alternation + seen-topic state
+scripts/news.py          business headlines from RSS feeds
 scripts/research.py      fetch real sources: Wikipedia + academic papers (OpenAlex)
-scripts/generate.py      build daily brief + vocab (grounded, cited, supervised)
+scripts/generate.py      build case study / PM lesson + vocab (grounded, cited, supervised)
 scripts/supervisor.py    fact-check pass — audits vs sources, auto-revises
 scripts/skills.py        load skills/<name>/SKILL.md prompts
-skills/                  modular skill prompts (brief-writer, fact-supervisor, weekly-reviewer)
+skills/                  modular skill prompts (case-study-writer, pm-lesson-writer, fact-supervisor, weekly-reviewer)
 scripts/weekly_review.py weekly active-recall vocab review
 scripts/llm.py           shared DeepSeek/OpenAI-compatible call (retry/backoff)
 scripts/vocab_log.py     append + load words in vocab/vocab.jsonl
 scripts/email_brief.py   Resend delivery
-interests.txt            broad areas to draw from
+interests.txt            topic pool (CASE: / PM: lines)
 daily/                   dated brief archive
 weekly/                  weekly review archive (YYYY-Www.md)
 vocab/vocab.jsonl        cumulative vocabulary log

@@ -54,3 +54,35 @@ def test_pick_area_falls_back_when_all_recent():
     seen = [{"area": "only-one"}]
     # With a single area there is nothing fresh; it must still return that area.
     assert topics.pick_area(areas, seen) == "only-one"
+
+
+# --- tracks (CASE / PM alternation) ----------------------------------------
+
+def test_parse_area_tags_and_default():
+    assert topics.parse_area("PM: Critical path method") == ("PM", "Critical path method")
+    assert topics.parse_area("case: Nokia") == ("CASE", "Nokia")
+    assert topics.parse_area("Nokia decline") == ("CASE", "Nokia decline")
+    # A colon that isn't a known tag stays part of the query.
+    assert topics.parse_area("Apple: the 1997 turnaround") == ("CASE", "Apple: the 1997 turnaround")
+
+
+def test_pick_area_alternates_tracks():
+    areas = ["CASE: A", "CASE: B", "PM: X", "PM: Y"]
+    assert topics.track_of(topics.pick_area(areas, [{"area": "CASE: A"}])) == "PM"
+    assert topics.track_of(topics.pick_area(areas, [{"area": "PM: X"}])) == "CASE"
+    # Legacy untagged history counts as CASE -> next is PM.
+    assert topics.track_of(topics.pick_area(areas, [{"area": "Monetary policy"}])) == "PM"
+    # Empty history starts with a case study.
+    assert topics.track_of(topics.pick_area(areas, [])) == "CASE"
+
+
+def test_pick_area_no_repeat_within_track():
+    areas = ["CASE: A", "CASE: B", "CASE: C", "PM: X"]
+    seen = [{"area": "CASE: A"}, {"area": "PM: X"}, {"area": "CASE: B"}, {"area": "PM: X"}]
+    picked = {topics.pick_area(areas, seen) for _ in range(50)}
+    assert picked == {"CASE: C"}
+
+
+def test_pick_area_single_track_pool_does_not_alternate():
+    areas = ["CASE: A", "CASE: B"]
+    assert topics.pick_area(areas, [{"area": "CASE: A"}]) == "CASE: B"

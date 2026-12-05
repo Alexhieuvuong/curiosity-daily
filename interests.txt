@@ -1,32 +1,101 @@
-# Curiosity Daily — broad interest areas (one per line).
-# Each morning the tool picks one area and finds a fresh, specific angle within it.
-# Edit freely: add, remove, reorder. Lines starting with '#' and blank lines are ignored.
+# Business Daily — topic pool (one per line).
+#
+# Each line is tagged with a TRACK:
+#   CASE: <company / event / theme>  -> a real business case study, broken down
+#   PM:   <project-management topic> -> a PMI/PMBOK-style lesson, taught through a real project
+# Untagged lines count as CASE. The daily run alternates CASE and PM days and never
+# repeats a line until the rest of its track has had a turn.
+# The text after the tag is also the research query (Wikipedia + OpenAlex), so name
+# something concrete. Lines starting with '#' and blank lines are ignored. Edit freely.
 
-Private equity and leveraged buyouts
-The informal economy
-Behavioral economics and cognitive biases
-Game theory and strategic incentives
-Network effects and platform economics
-Supply chains and logistics
-The economics of attention and media
-Geopolitics of energy and resources
-Monetary policy and central banking
-Insurance and the pricing of risk
-Black markets and illicit trade
-Urban economics and housing
-The economics of crime and punishment
-Labor markets and gig work
-Industrial organization and monopolies
-Development economics
-The history and nature of money
-Tax havens and offshore finance
-Venture capital and startup financing
-The economics of healthcare
-Commodity and agricultural markets
-Shipping and maritime trade
-Real estate and the value of land
-The science of habits and motivation
-Complex systems and emergence
-Auctions and market design
-The economics of information and signaling
-Pensions, debt, and demographics
+# --- Business case studies: global -------------------------------------------
+CASE: Nokia decline in the smartphone market
+CASE: Netflix transition from DVD rental to streaming
+CASE: Kodak and the invention of the digital camera
+CASE: Toyota Production System and lean manufacturing
+CASE: Boeing 737 MAX groundings
+CASE: Apple turnaround under Steve Jobs in 1997
+CASE: IBM turnaround under Lou Gerstner
+CASE: Blockbuster bankruptcy
+CASE: Starbucks expansion into China
+CASE: Walmart exit from Germany
+CASE: Uber sale of its Southeast Asia business to Grab
+CASE: Collapse of FTX
+CASE: Enron scandal
+CASE: Theranos
+CASE: WeWork failed IPO
+CASE: Amazon Web Services origin
+CASE: Microsoft cloud transformation under Satya Nadella
+CASE: Zara fast fashion supply chain
+CASE: IKEA flat-pack business model
+CASE: Southwest Airlines low-cost business model
+CASE: LEGO turnaround in the 2000s
+CASE: Nintendo Wii blue ocean strategy
+CASE: Samsung Galaxy Note 7 recall
+CASE: Johnson & Johnson Tylenol crisis
+CASE: Volkswagen emissions scandal
+CASE: Intel missing the smartphone chip market
+CASE: Nvidia pivot from gaming GPUs to AI computing
+CASE: Tesla Model 3 production ramp
+CASE: Alibaba Singles Day
+CASE: Costco membership warehouse model
+CASE: McDonald's real estate business model
+CASE: Disney acquisition of Pixar and Marvel
+CASE: Haier rendanheyi organization model
+CASE: Spotify freemium model
+CASE: Airbnb growth and the COVID-19 crisis
+CASE: Lehman Brothers bankruptcy
+CASE: Huawei under US sanctions
+CASE: TSMC foundry business model
+
+# --- Business case studies: Vietnam & Southeast Asia -------------------------
+CASE: Vinamilk
+CASE: VinFast
+CASE: Vingroup diversification
+CASE: FPT Corporation
+CASE: Viettel global expansion
+CASE: The Gioi Di Dong mobile retailer
+CASE: Masan Group
+CASE: Vietjet Air
+CASE: Hoa Phat Group steel
+CASE: Trung Nguyen coffee
+CASE: Grab super-app strategy
+CASE: Sea Limited and Shopee
+CASE: Gojek and Tokopedia merger
+CASE: Samsung manufacturing investment in Vietnam
+
+# --- Project management (PMI / PMBOK and beyond) -----------------------------
+PM: Critical path method
+PM: Earned value management
+PM: Work breakdown structure
+PM: Project risk management
+PM: Stakeholder management
+PM: Scope creep
+PM: Change control board
+PM: Project charter
+PM: Responsibility assignment matrix (RACI)
+PM: Program evaluation and review technique (PERT)
+PM: Critical chain project management
+PM: Scrum framework
+PM: Kanban in software development
+PM: Agile versus waterfall
+PM: Planning fallacy and reference class forecasting
+PM: Monte Carlo simulation in project scheduling
+PM: Project portfolio management
+PM: Benefits realisation management
+PM: Kotter's eight-step change model
+PM: Lessons learned and project post-mortems
+PM: Iron triangle of project management
+PM: Gantt chart
+PM: Big Dig Boston cost overruns
+PM: Sydney Opera House construction
+PM: Denver International Airport baggage system
+PM: Berlin Brandenburg Airport delays
+PM: HealthCare.gov launch failure
+PM: Apollo program management
+PM: Channel Tunnel construction
+PM: Panama Canal expansion project
+PM: Crossrail Elizabeth line delays
+PM: Airbus A380 wiring delays
+PM: James Webb Space Telescope cost overruns
+PM: London 2012 Olympics delivery

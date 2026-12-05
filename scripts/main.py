@@ -1,10 +1,11 @@
 """
-main.py — Curiosity Daily orchestrator.
+main.py — Business Daily orchestrator.
 
 Flow:
-  1. Load interest areas + already-covered topics (state).
-  2. Pick a fresh broad area, gather recent topic titles to avoid repeats.
-  3. Generate one English brief + vocabulary via DeepSeek (generate.py).
+  1. Load the topic pool (interests.txt) + already-covered topics (state).
+  2. Pick today's track (alternates CASE / PM) and a fresh topic within it.
+  3. Research it, then generate a case study or PM lesson + vocabulary (generate.py),
+     and prepend a short "Business headlines" section from RSS feeds (news.py).
   4. Save the brief to daily/YYYY-MM-DD-<slug>.md.
   5. Append the day's words to vocab/vocab.jsonl.
   6. Record the topic in data/seen_topics.json.
@@ -32,18 +33,20 @@ except ImportError:
 
 from topics import (  # noqa: E402  (import after dotenv load is intentional)
     load_interests, load_seen, already_done_today, recent_topic_titles,
-    pick_area, append_seen, slugify, today_str,
+    pick_area, parse_area, append_seen, slugify, today_str,
 )
+from news import headlines_section  # noqa: E402
 from research import fetch_sources  # noqa: E402
 from generate import generate  # noqa: E402
 from vocab_log import append_vocab  # noqa: E402
 from email_brief import send_email  # noqa: E402
 
 DAILY_DIR = os.path.join(ROOT, "daily")
+TRACK_ICON = {"CASE": "\U0001F4BC", "PM": "\U0001F4D0"}  # briefcase / triangular ruler
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Generate the daily curiosity brief.")
+    ap = argparse.ArgumentParser(description="Generate the daily Business Daily email.")
     ap.add_argument("--dry-run", action="store_true",
                     help="generate and print only; do not save, email, or update state")
     args = ap.parse_args()
@@ -59,13 +62,23 @@ def main():
 
     area = pick_area(areas, seen)
     recent = recent_topic_titles(seen, 30)
-    print(f"Area: {area}")
+    track, query = parse_area(area)
+    print(f"Track: {track}  Topic seed: {query}")
 
-    sources = fetch_sources(area)
+    sources = fetch_sources(query)
     print(f"Researched {len(sources)} source(s): {[s['title'] for s in sources]}")
 
-    topic, body, vocab = generate(area, recent, date_str, sources)
+    topic, body, vocab = generate(track, query, recent, date_str, sources)
     print(f"Topic: {topic}  ({len(vocab)} vocab words)")
+
+    # Headlines go first: a 1-minute scan, then the deep dive. Never blocks the email.
+    try:
+        news_md = headlines_section()
+    except Exception as e:
+        print(f"[news] skipped: {e}")
+        news_md = ""
+    if news_md:
+        body = news_md + "\n---\n\n" + body
 
     if args.dry_run:
         print("\n" + "=" * 70 + "\n")
@@ -84,7 +97,8 @@ def main():
 
     append_seen(seen, topic, area, date_str)
 
-    sent = send_email(f"\U0001F9E0 Curiosity Daily · {topic}", body)
+    icon = TRACK_ICON.get(track, TRACK_ICON["CASE"])
+    sent = send_email(f"{icon} Business Daily · {topic}", body)
     if not sent:
         # The brief is saved and state is recorded; only delivery failed. Exit non-zero
         # so the workflow (which still commits the brief) surfaces a failure notification.

@@ -1,5 +1,5 @@
 """
-topics.py — pick the day's interest area and track covered topics so nothing repeats.
+topics.py — pick the day's topic (alternating CASE / PM tracks) and track covered topics so nothing repeats.
 
 State lives in data/seen_topics.json as a list of
   {"date": "YYYY-MM-DD", "area": "<broad area>", "topic": "<specific title>"}
@@ -43,12 +43,45 @@ def recent_topic_titles(seen, n=30):
     return [e["topic"] for e in seen[-n:] if e.get("topic")]
 
 
+TRACKS = ("CASE", "PM")
+
+
+def parse_area(area):
+    """Split an interests.txt line into (track, query). Untagged lines are CASE.
+
+    "PM: Critical path method" -> ("PM", "Critical path method")
+    "Nokia decline"            -> ("CASE", "Nokia decline")
+    """
+    head, sep, rest = (area or "").partition(":")
+    tag = head.strip().upper()
+    if sep and tag in TRACKS and rest.strip():
+        return tag, rest.strip()
+    return "CASE", (area or "").strip()
+
+
+def track_of(area):
+    return parse_area(area)[0]
+
+
+def next_track(seen, areas):
+    """Alternate tracks day by day (CASE -> PM -> CASE ...), limited to tracks present."""
+    available = [t for t in TRACKS if any(track_of(a) == t for a in areas)]
+    if len(available) < 2:
+        return available[0] if available else "CASE"
+    last = track_of(seen[-1].get("area", "")) if seen else "PM"
+    return "PM" if last == "CASE" else "CASE"
+
+
 def pick_area(areas, seen):
-    """Random area, de-weighting ones used in the most recent rounds for variety."""
-    window = min(len(areas) - 1, len(seen)) if len(areas) > 1 else 0
-    recent_areas = {e.get("area") for e in seen[-window:]} if window else set()
-    fresh = [a for a in areas if a not in recent_areas]
-    return random.choice(fresh or areas)
+    """Pick an area from today's track, never repeating one until the rest of that
+    track's pool has had a turn."""
+    pool = [a for a in areas if track_of(a) == next_track(seen, areas)] or areas
+    pool_set = set(pool)
+    window = len(pool) - 1
+    recent_in_pool = [e.get("area") for e in seen if e.get("area") in pool_set]
+    recent = set(recent_in_pool[-window:]) if window > 0 else set()
+    fresh = [a for a in pool if a not in recent]
+    return random.choice(fresh or pool)
 
 
 def append_seen(seen, topic, area, date_str):
