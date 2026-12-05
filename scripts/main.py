@@ -6,6 +6,7 @@ Flow:
   2. Pick today's track (alternates CASE / PM) and a fresh topic within it.
   3. Research it, then generate a case study or PM lesson + vocabulary (generate.py),
      and prepend a short "Business headlines" section from RSS feeds (news.py).
+     A Vietnamese translation is appended below the English (translate.py).
   4. Save the brief to daily/YYYY-MM-DD-<slug>.md.
   5. Append the day's words to vocab/vocab.jsonl.
   6. Record the topic in data/seen_topics.json.
@@ -36,6 +37,7 @@ from topics import (  # noqa: E402  (import after dotenv load is intentional)
     pick_area, parse_area, append_seen, slugify, today_str,
 )
 from news import headlines_section  # noqa: E402
+from translate import add_vietnamese  # noqa: E402
 from research import fetch_sources  # noqa: E402
 from generate import generate  # noqa: E402
 from vocab_log import append_vocab  # noqa: E402
@@ -79,6 +81,9 @@ def main():
         news_md = ""
     if news_md:
         body = news_md + "\n---\n\n" + body
+
+    # Vietnamese version below the English one (headlines + deep dive). Fails soft.
+    body = add_vietnamese(body)
 
     if args.dry_run:
         print("\n" + "=" * 70 + "\n")

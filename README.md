@@ -24,6 +24,11 @@ Each morning's email has two parts:
 
 Both end with Sources and a **Vocabulary Builder** of 8–10 business/PM terms.
 
+3. **🇻🇳 Bản tiếng Việt**: below the English, a full Vietnamese translation of the
+   headlines and the deep dive (`scripts/translate.py`, `vi-translator` skill). Key terms
+   keep their English in brackets on first use, e.g. *đường găng (critical path)*. Sources
+   and vocabulary stay English-only. If translation fails, the English email still goes out.
+
 ## What you get each morning
 - An email (via Resend) with the day's headlines and deep dive.
 - A dated archive file: `daily/YYYY-MM-DD-<topic-slug>.md`.
@@ -100,11 +105,12 @@ Set repo Variables `API_BASE_URL=https://openrouter.ai/api/v1` and
 scripts/main.py          daily orchestrator
 scripts/topics.py        CASE/PM track alternation + seen-topic state
 scripts/news.py          business headlines from RSS feeds
+scripts/translate.py     Vietnamese version appended below the English
 scripts/research.py      fetch real sources: Wikipedia + academic papers (OpenAlex)
 scripts/generate.py      build case study / PM lesson + vocab (grounded, cited, supervised)
 scripts/supervisor.py    fact-check pass — audits vs sources, auto-revises
 scripts/skills.py        load skills/<name>/SKILL.md prompts
-skills/                  modular skill prompts (case-study-writer, pm-lesson-writer, fact-supervisor, weekly-reviewer)
+skills/                  modular skill prompts (case-study-writer, pm-lesson-writer, vi-translator, fact-supervisor, weekly-reviewer)
 scripts/weekly_review.py weekly active-recall vocab review
 scripts/llm.py           shared DeepSeek/OpenAI-compatible call (retry/backoff)
 scripts/vocab_log.py     append + load words in vocab/vocab.jsonl
