@@ -838,5 +838,10 @@
     "date": "2026-12-12",
     "area": "PM: Gantt chart",
     "topic": "The Gantt Chart: Seeing Time, Dependencies, and Drift on One Page"
+  },
+  {
+    "date": "2026-12-13",
+    "area": "CASE: Spotify freemium model",
+    "topic": "Spotify's Freemium Engine: Monetizing the Free Listener"
   }
 ]
